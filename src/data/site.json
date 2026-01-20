@@ -1,0 +1,71 @@
+{
+  "company": {
+    "name": "Spotlight Musical Theatre Academy",
+    "tagline": "Shining brightly since 2009",
+    "description": "Spotlight Musical Theatre Academy is committed to enhancing the lives of children both on and off the stage. We offer skill-based Musical Theatre training for youth aged 4-18 through our Saturday programs during the school year, along with summer camps and workshops, creating a nurturing environment for young performers.",
+    "phone": "(503) 740-6088",
+    "email": "sarakaspotlightmta@gmail.com",
+    "address": "Lakewood Center For The Arts, 368 S State St, Lake Oswego, OR 97034",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1768941993/auto-site-builder/Spotlight%20Musical%20Theatre%20Academy/image_0.jpg",
+    "primaryColor": "#1e40af",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Musical Theatre Program for Kids & Teens",
+    "subheadline": "Acting classes for kids and teens that spark imagination! Join Spotlight Musical Theatre Academy for fun, skill-building programs for youth in the performing arts.",
+    "cta": {
+      "label": "GET STARTED TODAY!",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://plus.unsplash.com/premium_photo-1693138542446-a46682d0e00b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8c3R1ZGVudHMlMjBzdHVkeWluZyUyMGNhbXB1c3xlbnwwfDB8fHwxNzY4OTA5OTE4fDA&ixlib=rb-4.1.0&q=80&w=1080"
+  },
+  "sections": {
+    "about": {
+      "headline": "About Spotlight",
+      "content": "Shining brightly since 2009, Spotlight Musical Theatre Academy is committed to enhancing the lives of children both on and off the stage. We offer skill-based Musical Theatre training for youth aged 4-18 through our Saturday programs during the school year, along with summer camps and workshops, creating a nurturing environment for young performers. Our thoughtfully designed programs create an exciting and supportive atmosphere, empowering each student to fully embrace their potential to shine, while allowing them to dive deeper into a world of exploration, engagement, and skill enhancement.",
+      "image": "https://plus.unsplash.com/premium_photo-1682437923612-bc62461a936c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8dW5pdmVyc2l0eSUyMGxpYnJhcnklMjBtb2Rlcm58ZW58MHwwfHx8MTc2ODkwODEwOXww&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    "services": {
+      "headline": "Our Saturday Programs"
+    },
+    "team": {
+      "headline": "Meet Spotlight's Teachers"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Have Questions? Contact Us Today!"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Portfolio",
+        "href": "/portfolio"
+      }
+    ],
+    "ctaButton": {
+      "label": "GET STARTED TODAY!",
+      "href": "/about"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Spotlight Musical Theatre Academy. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Spotlight Musical Theatre Academy | Musical Theatre Program for Kids & Teens",
+    "description": "Acting classes for kids and teens that spark imagination! Join Spotlight Musical Theatre Academy for fun, skill-building programs for youth in the performing arts."
+  }
+}
